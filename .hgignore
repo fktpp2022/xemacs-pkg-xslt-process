@@ -1,0 +1,14 @@
+^#\..*#$
+^\.#
+~$
+\.elc$
+\.html$
+\.info$
+^INSTALL$
+^README$
+^lisp/_pkg\.el$
+^lisp/auto-autoloads\.el$
+^lisp/custom-defines\.el$
+^lisp;custom-load\.el$
+^package-info$
+^pdepends\.mk$

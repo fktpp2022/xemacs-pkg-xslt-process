@@ -1,0 +1,19 @@
+(xslt-process
+  (standards-version 1.0
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority medium
+   category CATEGORY
+   dump nil
+   description "XSLT processing support."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (xslt-process)
+   requires (REQUIRES)
+   type regular
+))

@@ -1,0 +1,229 @@
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.14 released.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.13 released.
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .cvsignore: Remove.
+	* doc/.cvsignore: Remove.
+	* lisp/.cvsignore: Remove.
+	* .hgignore: New file.
+	* xslt-process.texi: Update for texinfo 5.x.
+
+2005-07-27  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.12 released.
+
+2004-04-24  Adrian Aichner  <adrian@xemacs.org>
+
+	* doc/xslt-process.texi (Installation): Update JDEE URL.
+
+2003-10-26  Ville Skyttä  <scop@xemacs.org>
+
+	* INSTALL: cvs rm'd, generated from doc/xslt-process.texi.
+	* README: Ditto.
+	* .cvsignore: Add INSTALL and README.
+
+2003-03-09  Ben Wing  <ben@xemacs.org>
+
+	* Makefile (jar):
+	* Makefile (doc): Removed.
+	Delete explicit compile:: and binkit: rules.
+	Don't add custom-load.elc to the list of generated elc's.
+	Move the include of XEmacs.rules closer to the end of the file.
+	Use EXPLICIT_DOCS instead of explicitly giving the targets
+	and dependencies.  Move some stuff (INSTALL, README, homepage)
+	from doc/Makefile.  Eliminate MAKE=, .PHONY lines.
+	Add EXTRA_DOC_FILES.  Eliminate all references to DATA_3_FILES,
+	which referenced doc files (they don't belong in the data files
+	and are handled automatically now).  Add INSTALL, README to
+	EXTRA_SOURCES, EXTRA_DEPENDENCIES.
+
+2002-11-29  Ben Wing  <ben@xemacs.org>
+
+	* .cvsignore: Remove files now handled automatically by CVS.
+	* Makefile (DATA_3_FILES): Only build .ps/.pdf if we have working
+	texi2dvi, texi2pdf.
+	* Makefile (doc):
+	Use `compile' instead of hard-coded `all'.
+	* doc/Makefile (.texi.dvi):
+	* doc/Makefile (dvi):
+	Only build .ps/.pdf if we have working texi2dvi, texi2pdf.
+	* doc/Makefile (all): Removed.
+	* doc/Makefile (compile): New.
+	Use `compile' instead of hard-coded `all'.
+
+2002-10-15  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (srckit): Remove.
+
+2002-10-14  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (MANUALS): Removed (unused).
+
+2002-10-08  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.11 released.
+
+2002-10-08  Mats Lidell <matsl@contactor.se>
+
+	* Makefile (REQUIRES): Add indirect xemacs-devel requirement.
+
+2002-07-14  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.10 released.
+
+	* doc/Makefile (.texi.dvi): Add -o option to dvips so people's
+	printers don't start churning out pages during a build.
+
+2002-06-27  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.09 released.
+
+2002-06-26  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile (all): Change target for building docs to "doc". 
+
+2002-06-26  Steve Youngs  <youngs@xemacs.org>
+
+	* doc/Makefile: Make inclusion of XEmacs.rules dependent on
+	whether or not "html" was specified as the target. 
+	(PS): Removed.
+	(PDF): Removed.
+	(.texi.dvi): Also build the .pdf and .ps files here.
+	(.dvi.ps): Removed.
+	(all): Just do "info" and "dvi" because "dvi" does "pdf" and "ps"
+	(.texi.pdf): Removed.
+	(ps): Removed.
+	(pdf): Removed.
+
+2002-06-26  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.08 released.
+
+2002-06-09  Adrian Aichner  <adrian@xemacs.org>
+
+	* doc/Makefile (HTML_FILES): New.
+	* doc/Makefile (HTML_DEP): New.
+	* doc/Makefile: Include XEmacs.rules.
+	* doc/Makefile (.texi.html): Removed.
+	* doc/Makefile (all): Make double-colon, remove html from
+	dependencies.
+	* doc/Makefile (html): Remove.
+	* doc/Makefile (homepage): Process HTML_DEP, not HTML.
+	* doc/Makefile (html): Removed.
+	* doc/Makefile (clean): Add HTML_FILES.
+	* doc/Makefile (distclean): Make double-colon.
+
+2002-06-09  Adrian Aichner  <adrian@xemacs.org>
+
+	* Makefile (HTML_FILES): Removed.
+	* Makefile (HTML_DEP): Removed.
+	* Makefile (html): New.  Delegate to doc/Makefile.
+	* Makefile (distclean): New.  Ditto.
+
+2002-05-09  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.07 released.
+
+	* Makefile (REQUIRES): Add fsf-compat.
+	(PRELOADS): Remove.
+
+2002-01-15  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile (DATA_3_FILES): Remove *.html files.
+
+2002-01-07  Adrian Aichner  <adrian@xemacs.org>
+
+	* Makefile (HTML_FILES): New.
+	* Makefile (HTML_DEP): New.
+
+2001-12-29  Norbert Koch  <nk@LF.net>
+
+	* Makefile:
+	* doc/Makefile:
+	Define and use make variables instead of hardcoding names.
+
+2001-08-25  Vin Shelton  <acs@xemacs.org>
+
+	* Makefile:
+	Added sh-script to requires list.
+
+2001-06-18  Ben Wing  <ben@xemacs.org>
+
+	* Makefile:
+	Fix to compile in the absence of an installed package tree.
+
+2001-04-30  Ovidiu Predescu  <ovidiu@cup.hp.com>
+
+	* Makefile: Define the proper paths where the files should go.
+
+	* lisp/xslt-process.el (xslt-process-find-xslt-directory):
+	Modified to take into account the XEmacs packaging scheme.
+
+2001-04-17  Steve Youngs  <youngs@xemacs.org>
+
+	* Makefile: Add 'ELCS_1', 'ELCS_1_FILES', 'DATA_FILES' &
+	'EXTRA_SOURCES' sections.
+
+2001-02-26  Ovidiu Predescu  <ovidiu@cup.hp.com>
+
+	* doc/xslt-process.texi: Added new TODO item: Add check to observe
+	changes in the Java additional classpath and restart BSH if such
+	changes occur while it's running.
+
+Thu Feb 15 01:22:23 2001  Ovidiu Predescu  <ovidiu@cup.hp.com>
+
+	* doc/xslt-process.texi: Reorganized and enhanced the
+	documentation.
+
+Sun Feb 11 23:51:24 2001  Ovidiu Predescu  <ovidiu@cup.hp.com>
+
+	* doc/xslt-process.texi: Updated with the latest changes.
+
+	* lisp/xslt-process.el: Move the customization in the programming
+	tools submenu.
+
+	* java/xslt/TrAX.java: Added the ability to use a cache with the
+	file URL protocol.
+
+Fri Feb  9 09:55:22 2001  Ovidiu Predescu  <ovidiu@cup.hp.com>
+
+	* TODO: Updated.
+
+	* java/xslt/TrAX.java: Added support for cached
+	stylesheets. Currently only http: URIs seem to be handled well,
+	but file: will follow soon. It looks like the FTP support does not
+	work.
+
+Wed Feb  7 19:47:20 2001  Ovidiu Predescu  <ovidiu@cup.hp.com>
+
+	* lisp/xslt-process.el: Renamed Xalan2 to TrAX as the support code
+	works with any TrAX processor.
+
+Thu Jan  4 01:23:25 2001  Ovidiu Predescu  <ovidiu@cup.hp.com>
+
+	* doc/xslt-process.texi: Updated the documentation for the 1.1
+	release.
+
+Wed Jan  3 23:37:15 2001  Ovidiu Predescu  <ovidiu@cup.hp.com>
+
+	* lisp/xslt-process.el: Added xslt-process-additional-classpath to
+	allow passing additional classpath arguments to BSH (suggestion
+	from T.V. Raman <tvraman@almaden.ibm.com>).
+
+Fri Dec 15 00:29:44 2000  Ovidiu Predescu  <ovidiu@cup.hp.com>
+
+	* lisp/xslt-process.el: Handle user agent specification for
+	Cocoon.
+	* java/xslt/Cocoon1.java: Handle user agent specification.
+
+Thu Dec 14 22:45:43 2000  Ovidiu Predescu  <ovidiu@cup.hp.com>
+
+	* lisp/xslt-process.el: Always display error messages in a buffer,
+	even when applying the stylesheet fails because of JVM startup
+	problems.
